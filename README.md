@@ -19,6 +19,9 @@ GitHub Pages でホスティングし、カスタムドメイン `ourpins.app` �
 | `/partners` | [`partners/index.html`](partners/index.html) | パートナー・掲載相談 |
 | （404） | [`404.html`](404.html) | Not Found |
 | `/invite/?code=…` | [`invite/index.html`](invite/index.html) | 画像付きのグループ招待。en/zh-Hans/zh-Hant/ko配下にも静的ページ |
+| `/lax-board/` | [`lax-board/index.html`](lax-board/index.html) | Lacrosse Board（ラクロス作戦ボード）のLP。英語は `/lax-board/en/` |
+| `/lax-board/support/` | [`lax-board/support/index.html`](lax-board/support/index.html) | Lacrosse Board のサポート（英語は `/lax-board/en/support/`） |
+| `/lax-board/privacy/` | [`lax-board/privacy/index.html`](lax-board/privacy/index.html) | Lacrosse Board のプライバシーポリシー（英語は `/lax-board/en/privacy/`） |
 
 共通: [`styles.css`](styles.css)（デザイントークン・全ページ共通スタイル）、
 [`site.js`](site.js)（控えめなモーション：スクロール表示・ヒーロー演出・ピン演出。`prefers-reduced-motion` 対応）、
@@ -26,6 +29,14 @@ GitHub Pages でホスティングし、カスタムドメイン `ourpins.app` �
 
 > 拡張子なしURL（`/privacy` 等）のため、各ページは「フォルダ + index.html」で配置しています。
 > `styles.css` / `site.js` はキャッシュ更新用に `?v=N` を付けて参照しています（更新時は番号を上げる）。
+
+## Lacrosse Board（`/lax-board/`）
+
+OurPins とは別の見た目（アプリと同じ芝の緑）で、`lax-board/lax.css`・`lax.js` だけを使います。
+フィールドの線と駒の配置は `lax-board/fields.js` にあり、アプリのリポジトリの
+`docs/preview/export-fields.ts` で書き出したものです（手で編集しない）。
+プライバシーポリシーの本文は `yama-x-yama/laxboard-legal` と同じで、変えるときは両方とアプリ側の
+`docs/privacy-policy.md` を一緒に直します。App Store で公開されるまで、ボタンは「近日公開」表示です。
 
 ## 連絡先
 
