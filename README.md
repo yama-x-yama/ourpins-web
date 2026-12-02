@@ -22,6 +22,9 @@ GitHub Pages でホスティングし、カスタムドメイン `ourpins.app` �
 | `/lax-board/` | [`lax-board/index.html`](lax-board/index.html) | Lacrosse Board（ラクロス作戦ボード）のLP。英語は `/lax-board/en/` |
 | `/lax-board/support/` | [`lax-board/support/index.html`](lax-board/support/index.html) | Lacrosse Board のサポート（英語は `/lax-board/en/support/`） |
 | `/lax-board/privacy/` | [`lax-board/privacy/index.html`](lax-board/privacy/index.html) | Lacrosse Board のプライバシーポリシー（英語は `/lax-board/en/privacy/`） |
+| `/rugby-board/` | [`rugby-board/index.html`](rugby-board/index.html) | Rugby Board（ラグビー作戦ボード）のLP。英語は `/rugby-board/en/` |
+| `/rugby-board/support/` | [`rugby-board/support/index.html`](rugby-board/support/index.html) | Rugby Board のサポート（英語は `/rugby-board/en/support/`） |
+| `/rugby-board/privacy/` | [`rugby-board/privacy/index.html`](rugby-board/privacy/index.html) | Rugby Board のプライバシーポリシー（英語は `/rugby-board/en/privacy/`） |
 
 共通: [`styles.css`](styles.css)（デザイントークン・全ページ共通スタイル）、
 [`site.js`](site.js)（控えめなモーション：スクロール表示・ヒーロー演出・ピン演出。`prefers-reduced-motion` 対応）、
@@ -37,6 +40,15 @@ OurPins とは別の見た目（アプリと同じ芝の緑）で、`lax-board/l
 `docs/preview/export-fields.ts` で書き出したものです（手で編集しない）。
 プライバシーポリシーの本文は `yama-x-yama/laxboard-legal` と同じで、変えるときは両方とアプリ側の
 `docs/privacy-policy.md` を一緒に直します。App Store で公開されるまで、ボタンは「近日公開」表示です。
+
+## Rugby Board（`/rugby-board/`）
+
+Lacrosse Board のページと同じ作りで、色だけアプリに合わせています（紺の地にアンバー、グラウンドは緑）。
+`rugby-board/rugby.css`・`rugby.js` だけを使います。グラウンドの線と駒の配置は `rugby-board/fields.js` にあり、
+アプリのリポジトリ（`yama-x-yama/rugbyboard`）の `docs/preview/export-fields.ts` で書き出したものです（手で編集しない）。
+アプリの画面写真はまだ無いので、「使い方」の3枚はボードそのものを同じデータで描いています。実機の画面が撮れたら差し替えます。
+プライバシーポリシーの本文はアプリ側の `docs/privacy-policy.md` と同じで、変えるときは両方を一緒に直します。
+App Store で公開されるまで、ボタンは「近日公開」表示です。ストアでの名前は未定です（「Rugby Board」は取得済みでした）。
 
 ## 連絡先
 
