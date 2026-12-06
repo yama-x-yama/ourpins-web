@@ -39,7 +39,7 @@ OurPins とは別の見た目（アプリと同じ芝の緑）で、`lax-board/l
 フィールドの線と駒の配置は `lax-board/fields.js` にあり、アプリのリポジトリの
 `docs/preview/export-fields.ts` で書き出したものです（手で編集しない）。
 プライバシーポリシーの本文は `yama-x-yama/laxboard-legal` と同じで、変えるときは両方とアプリ側の
-`docs/privacy-policy.md` を一緒に直します。App Store で公開されるまで、ボタンは「近日公開」表示です。
+`docs/privacy-policy.md` を一緒に直します。ボタンは App Store のバッジ（1.0 公開済み、2026-12-06）。
 
 ## Rugby Board（`/rugby-board/`）
 

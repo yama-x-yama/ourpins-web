@@ -49,6 +49,9 @@ a{color:inherit}
 
 /* ---------- buttons ---------- */
 .cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px}
+.store{display:inline-flex;flex:none;border-radius:12px}
+.store img{display:block;height:52px;width:auto;max-width:none}
+.store:focus-visible{outline:2px solid var(--accent,#5BE08C);outline-offset:4px}
 .soon{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 22px 0 16px;border-radius:14px;background:var(--text);color:#0A0F0C;text-decoration:none;font-weight:700;font-size:15px;line-height:1.15}
 .soon svg{width:22px;height:22px;flex:none}
 .soon small{display:block;font-weight:500;font-size:11px;opacity:.65;letter-spacing:.02em}
